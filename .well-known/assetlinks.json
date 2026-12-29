@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.worldinframes.twa",
+        "sha256_cert_fingerprints": ["9B:05:57:35:8A:E5:64:65:49:77:D9:0B:7B:C5:93:0D:4E:DD:E2:3C:62:AC:0F:75:4A:11:E5:7D:2A:01:96:F9"]
+      }
+    }]
